@@ -1,8 +1,13 @@
 # Portico
 
-**Run Windows apps and games on your Mac.** Give a favorite Windows editor, a portable utility, or a classic game a place on a familiar desktop. Portico includes Wine, so you can get started without setting up a Windows virtual machine.
+**Run familiar Windows apps and games on your Mac without installing Windows or setting up a virtual machine.**
 
-**English** · [简体中文](README.zh-CN.md) · [Downloads](https://github.com/Lingxi-AI-cn/Portico/releases/latest)
+When Notepad++ opens a file or a game draws a frame, it calls on services that Windows normally provides. Those interfaces are called the **Windows API**. Portico includes Wine, which implements those interfaces on macOS so compatible Windows programs can run on your Mac.
+
+**English** · [简体中文](README.zh-CN.md) · [Download Portico](https://github.com/Lingxi-AI-cn/Portico/releases/latest)
+
+- **New Wine, familiar settings.** Portico 0.2.64 is built on **Wine 11.23**, the latest Wine development release at the time it shipped. Portico gives Wine a redesigned settings interface and sets up your first environment for you. To give an older game a different Windows version or make a Mac folder appear as a Windows drive, open **Environment Settings** and choose it there.
+- **4,165 Windows apps and games with installation instructions built in.** The Software Center covers favorites such as Notepad++, 7-Zip, WPS Office and Steam. For **953 titles, one click starts automatic installation**. Where an official download is available, Portico fetches the installer from the publisher, prepares the components it needs and starts setup. Portico includes the setup instructions and download links only. You get the apps and games from their publishers and can launch them from Start once installed. If a title uses Steam or needs an installer you already own, you'll see that before you start.
 
 ![Portico desktop with shortcuts to Heroes of Might and Magic V, Notepad++ and Steam](screenshots/desktop.jpg)
 
@@ -15,12 +20,15 @@ Open **Apple menu → About This Mac** to find your chip and macOS version.
 | Apple silicon (M-series), macOS 15 or later | [Download for Apple silicon · build 76](https://github.com/Lingxi-AI-cn/Portico/releases/download/v0.2.64/Portico-0.2.64-76-Apple-Silicon.zip) |
 | Intel Mac running macOS Catalina 10.15.7 | [Download for Intel Catalina · build 77](https://github.com/Lingxi-AI-cn/Portico/releases/download/v0.2.64/Portico-0.2.64-77-Catalina-Intel.zip) |
 
-Unzip the download, drag **Portico.app** to **Applications**, then open it. On Apple silicon, allow macOS to install Rosetta if prompted.
+Unzip the download, drag **Portico.app** to **Applications**, then open it.
+
+- **Apple silicon (M-series) requires Rosetta 2.** The bundled Wine runtime uses Intel instructions. Rosetta 2 translates them for your Mac. If macOS prompts you to install Rosetta on first use, choose **Install** and follow the prompts. [Apple’s installation guide](https://support.apple.com/en-us/102527)
+- **Intel Macs run the Catalina edition natively.** The Intel processor executes the x86 instructions used by Wine and compatible Windows programs directly. No Rosetta installation is needed.
 
 ## Try your first app
 
 1. Open **Install apps** on the taskbar. Try searching for **Notepad++**, or browse the Software Center by category.
-2. Select the app and review its installation instructions. Portico can download the installer and prepare the components it needs. Some entries ask for your own installer or open in Steam.
+2. Select **Notepad++**, review its installation instructions and choose **Install**. Portico prepares the environment and opens the official installer. Follow the prompts to finish.
 3. Once installed, find the app in **Start**. Right-click it to pin it to the desktop. Next time, double-click its icon.
 
 ![Software Center with categories, search and app cards](screenshots/software-center.jpg)

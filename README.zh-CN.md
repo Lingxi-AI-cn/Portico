@@ -1,8 +1,13 @@
 # Portico
 
-**在 Mac 上运行 Windows 应用与游戏。** 把顺手的 Windows 编辑器、解压就能用的小工具，还有舍不得放下的老游戏，放进一个熟悉的桌面。Portico 已内置 Wine，无需先配置 Windows 虚拟机。
+**在 Mac 上打开熟悉的 Windows 应用和游戏，无需安装 Windows 或创建虚拟机。**
 
-[English](README.md) · **简体中文** · [版本下载](https://github.com/Lingxi-AI-cn/Portico/releases/latest)
+当 Notepad++ 打开文件、游戏画出一帧画面时，它们都会调用 Windows 提供的功能。这些接口统称为 **Windows API**。Portico 内置的 Wine 在 macOS 上实现了这些接口，让兼容的 Windows 程序可以直接在 Mac 上运行。
+
+[English](README.md) · **简体中文** · [下载 Portico](https://github.com/Lingxi-AI-cn/Portico/releases/latest)
+
+- **新版 Wine，熟悉的设置。** Portico 0.2.64 基于发布时最新的 Wine 开发版 **11.23**，并重新设计了 Wine 的设置界面。第一个运行环境会自动建好。想给老游戏换个 Windows 版本，或把 Mac 文件夹映射成 Windows 盘符，都能在「环境设置」里点选完成。
+- **4,165 款 Windows 应用和游戏，安装步骤提前配好。** 软件中心收录了 Notepad++、7-Zip、WPS Office、Steam 等常用软件，也为游戏准备了相应的安装方式。当前有 **953 款支持一键开始自动安装**。有官方下载源时，Portico 会从发布方下载安装包，准备所需组件，并启动安装程序。Portico 提供安装配置和下载链接，第三方软件和游戏本体由各自的发布方分发。装好后，从「开始」菜单就能启动。需要通过 Steam 安装或自备安装包时，软件中心会在开始前说明。
 
 ![Portico 桌面上的《英雄无敌 5》、Notepad++ 和 Steam 快捷方式](screenshots/desktop.jpg)
 
@@ -15,12 +20,15 @@
 | Apple 芯片（M 系列），macOS 15 或更高版本 | [下载 Apple 芯片版 · 构建 76](https://github.com/Lingxi-AI-cn/Portico/releases/download/v0.2.64/Portico-0.2.64-76-Apple-Silicon.zip) |
 | 搭载 Intel 处理器、运行 macOS Catalina 10.15.7 的 Mac | [下载 Intel Catalina 版 · 构建 77](https://github.com/Lingxi-AI-cn/Portico/releases/download/v0.2.64/Portico-0.2.64-77-Catalina-Intel.zip) |
 
-解压后，将 **Portico.app** 拖入「应用程序」并打开。使用 Apple 芯片的 Mac 如果提示安装 Rosetta，跟随系统提示安装即可。
+解压后，将 **Portico.app** 拖入「应用程序」并打开。
+
+- **Apple 芯片（M 系列）需要 Rosetta 2。** 随包的 Wine 使用 Intel 指令，Rosetta 2 负责在 M 系列芯片上翻译执行。首次使用时，如果 macOS 提示安装 Rosetta，点「安装」并按提示完成即可。[Apple 安装说明](https://support.apple.com/zh-cn/102527)
+- **Intel Mac 可原生执行。** Catalina 版的 Wine 和兼容 Windows 程序的 x86 指令直接在 Intel 处理器上运行，无需 Rosetta。
 
 ## 安装第一个应用
 
 1. 点任务栏的 **安装应用**。可以先试试搜索 **Notepad++**，也可以按分类浏览软件中心。
-2. 选中应用，查看安装说明。Portico 可以下载安装包，准备应用需要的组件。部分软件需要你提供安装文件，部分游戏会通过 Steam 安装。
+2. 选中 **Notepad++**，查看安装说明，点「安装」。Portico 会准备运行环境并打开官方安装程序，按向导完成安装即可。
 3. 安装完成后，在 **开始** 菜单里找到应用，右键选择固定到桌面。下次双击图标就能打开。
 
 ![软件中心的分类、搜索框和应用卡片](screenshots/software-center.jpg)
