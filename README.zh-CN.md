@@ -17,8 +17,8 @@
 
 | 你的 Mac | 下载 Portico 0.2.64 |
 | --- | --- |
-| Apple 芯片（M 系列），macOS 15 或更高版本 | [下载 Apple 芯片版 · 构建 90](https://github.com/Lingxi-AI-cn/Portico/releases/download/v0.2.64/Portico-0.2.64-90-Apple-Silicon.zip) |
-| 搭载 Intel 处理器、运行 macOS Catalina 10.15.7 的 Mac | [下载 Intel Catalina 版 · 构建 90](https://github.com/Lingxi-AI-cn/Portico/releases/download/v0.2.64/Portico-0.2.64-90-Catalina-Intel.zip) |
+| Apple 芯片（M 系列），macOS 15 或更高版本 | [下载 Apple 芯片版 · 构建 91](https://github.com/Lingxi-AI-cn/Portico/releases/download/v0.2.64/Portico-0.2.64-91-Apple-Silicon.zip) |
+| 搭载 Intel 处理器、运行 macOS Catalina 10.15.7 的 Mac | [下载 Intel Catalina 版 · 构建 91](https://github.com/Lingxi-AI-cn/Portico/releases/download/v0.2.64/Portico-0.2.64-91-Catalina-Intel.zip) |
 
 解压后，将 **Portico.app** 拖入「应用程序」并打开。
 

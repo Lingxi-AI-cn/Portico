@@ -17,8 +17,8 @@ Open **Apple menu → About This Mac** to find your chip and macOS version.
 
 | Your Mac | Download Portico 0.2.64 |
 | --- | --- |
-| Apple silicon (M-series), macOS 15 or later | [Download for Apple silicon · build 90](https://github.com/Lingxi-AI-cn/Portico/releases/download/v0.2.64/Portico-0.2.64-90-Apple-Silicon.zip) |
-| Intel Mac running macOS Catalina 10.15.7 | [Download for Intel Catalina · build 90](https://github.com/Lingxi-AI-cn/Portico/releases/download/v0.2.64/Portico-0.2.64-90-Catalina-Intel.zip) |
+| Apple silicon (M-series), macOS 15 or later | [Download for Apple silicon · build 91](https://github.com/Lingxi-AI-cn/Portico/releases/download/v0.2.64/Portico-0.2.64-91-Apple-Silicon.zip) |
+| Intel Mac running macOS Catalina 10.15.7 | [Download for Intel Catalina · build 91](https://github.com/Lingxi-AI-cn/Portico/releases/download/v0.2.64/Portico-0.2.64-91-Catalina-Intel.zip) |
 
 Unzip the download, drag **Portico.app** to **Applications**, then open it.
 
